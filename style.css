@@ -1,0 +1,234 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #100510;
+    color: white;
+    font-family: Georgia, serif;
+    overflow-x: hidden;
+    text-align: center;
+}
+
+.welcome {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: radial-gradient(circle, #52152e, #100510 70%);
+}
+
+.glowing-heart {
+    font-size: 90px;
+    animation: heartbeat 1.2s infinite;
+    filter: drop-shadow(0 0 25px red);
+}
+
+.welcome h1 {
+    margin: 25px 0;
+    font-size: 32px;
+    color: #ffb5d2;
+}
+
+.welcome p {
+    color: #e8c5d5;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 15px 30px;
+    background: linear-gradient(45deg, #ff174f, #ff69a6);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    box-shadow: 0 0 25px #ff174f;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+.hidden {
+    display: none;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    background: radial-gradient(circle, #54172f, #100510);
+}
+
+.small-text {
+    color: #ff9bc1;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin: 25px 0;
+    line-height: 1.4;
+}
+
+.hero h1 span {
+    display: block;
+    color: #ff7eae;
+}
+
+.big-heart {
+    font-size: 110px;
+    margin: 25px;
+    animation: heartbeat 1.2s infinite;
+    filter: drop-shadow(0 0 30px #ff174f);
+}
+
+.intro {
+    font-size: 18px;
+    color: #eecbd9;
+    line-height: 1.7;
+}
+
+.love-letter,
+.compliments,
+.final-message {
+    padding: 80px 20px;
+    max-width: 750px;
+    margin: auto;
+}
+
+.love-letter {
+    line-height: 2;
+}
+
+.love-letter h2,
+.compliments h2 {
+    color: #ff83b2;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.love-letter p {
+    margin: 20px 0;
+    color: #f3dce6;
+    font-size: 17px;
+}
+
+.compliment-box {
+    padding: 22px;
+    margin: 18px 0;
+    border: 1px solid #a93a69;
+    background: rgba(255, 60, 120, 0.08);
+    border-radius: 15px;
+    font-size: 17px;
+    transition: 0.4s;
+}
+
+.compliment-box:hover {
+    transform: scale(1.04);
+    background: rgba(255, 60, 120, 0.2);
+}
+
+.compliment-box div {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.final-message {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.final-heart {
+    font-size: 90px;
+    animation: heartbeat 1s infinite;
+}
+
+.final-message h1 {
+    color: #ff8eb8;
+    margin: 25px 0;
+}
+
+.final-message p {
+    line-height: 2;
+    color: #f1d2df;
+    font-size: 17px;
+}
+
+.final-message h2 {
+    margin: 35px 0;
+    color: #ff477f;
+}
+
+.signature {
+    font-style: italic;
+    margin-top: 30px;
+}
+
+.hearts-container {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.heart {
+    position: absolute;
+    bottom: -30px;
+    animation: floatUp linear forwards;
+    opacity: 0.8;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .love-letter h2,
+    .compliments h2 {
+        font-size: 25px;
+    }
+
+    .big-heart {
+        font-size: 85px;
+    }
+
+    .love-letter p {
+        font-size: 16px;
+    }
+
+}
+
